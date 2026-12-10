@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:pwa": "vite build --mode pwa",
+    "dev:pwa": "vite --mode pwa",
+    "release": "node ../f12-games/tools/release.mjs"
   },
   "dependencies": {
     "@series-inc/rundot-game-sdk": "^5.48.0",

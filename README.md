@@ -40,3 +40,16 @@ Outside the RUN app, SDK calls (save, leaderboard, haptics, analytics) use local
 4. Optional, later: `rundot game set-public` submits it for review so it can appear publicly and count for jam leaderboards.
 
 To refresh the SDK docs in `rundot/docs/` run `npx rundot-sdk-setup -y`, and to reinstall the agent skills run `rundot skills install --agent claude`.
+
+## F12 Games
+
+The same game also builds as an installable web app for games.f12crowd.com, using the
+platform in the `drokho/f12-games` repo. That repo must sit next to this folder as `../f12-games`.
+
+    npm run build:pwa                     # F12 web app in dist-pwa/
+    node ../f12-games/tools/serve.mjs .   # local copy of the site (needs PHP)
+    npm run release                       # deploy to RUN and upload to F12 Games
+    npm run release -- --pwa              # F12 Games only
+
+Uploads need `../f12-games/.env.deploy` with the FTP login. Settings are in `f12.config.json`;
+the leaderboard is the shared F12 board.

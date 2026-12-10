@@ -1,3 +1,4 @@
+import './style.css';
 import * as THREE from 'three';
 import * as CANNON from 'cannon-es';
 import RundotGameAPI from '@series-inc/rundot-game-sdk/api';
